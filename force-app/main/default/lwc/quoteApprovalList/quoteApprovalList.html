@@ -1,0 +1,11 @@
+<template>
+    <lightning-card title="Pending Quotes for Approval">
+        <lightning-datatable
+            key-field="Id"
+            data={quotes}
+            columns={columns}
+            onrowaction={handleRowAction}
+            hide-checkbox-column>
+        </lightning-datatable>
+    </lightning-card>
+</template>
